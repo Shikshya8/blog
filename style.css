@@ -1,0 +1,335 @@
+/* Base Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #eee8e8;
+    color: #333;
+    overflow-x: hidden;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 15px 0;
+}
+
+/* 1. NAVBAR STYLES */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+    z-index: 100;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.menu-icon {
+    font-size: 20px;
+    cursor: pointer;
+    color: #606060;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+    font-size: 22px;
+    color: #000;
+}
+
+.logo-icon {
+    color: #ff0000;
+}
+
+.nav-center {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 40%;
+}
+
+
+.search-box {
+    display: flex;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 8px 15px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-box button {
+    padding: 0 20px;
+    border: none;
+    background-color: #f8f8f8;
+    border-left: 1px solid #ccc;
+    cursor: pointer;
+    color: #100e0e;
+}
+
+.mic-icon {
+    font-size: 16px;
+    background-color: #f0f0f0;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 18px;
+    color: #606060;
+}
+
+.nav-right i {
+    cursor: pointer;
+}
+
+.profile-pic-placeholder {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #bbb; /* Add image via background-image later if preferred */
+}
+
+
+
+.main-container {
+    display: flex;
+    margin-top: 60px;
+}
+
+
+.sidebar {
+    width: 240px;
+    background-color: #fff;
+    padding: 15px;
+}
+
+
+.shortcut-links a {
+    display: flex;       
+    align-items: center;  
+    text-decoration: none;
+    color: #606060;     
+    margin-bottom: 25px;  
+    font-size: 14px;
+}
+
+.sidebar-icon {
+    width: 32px;          
+    height: auto;          
+    margin-right: 20px;    
+}
+
+/* 4. Style the active link (Home) */
+.shortcut-links a.active {
+    color: #000000;        
+       
+}
+
+.nav-links {
+    list-style: none;
+}
+
+.nav-links li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #606060;
+    font-size: 14px;
+}
+
+.nav-links li:hover, .nav-links li.active {
+    background-color: #f2f2f2;
+    color: #ff0000;
+    font-weight: 500;
+}
+
+.nav-links li i {
+    font-size: 18px;
+    width: 20px;
+}
+
+
+.subscribed-section h3 {
+    font-size: 12px;
+    color: #606060;
+    padding-left: 15px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.sub-list {
+    list-style: none;
+}
+
+.sub-list li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 8px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+}
+
+.sub-list li:hover {
+    background-color: #f2f2f2;
+}
+
+.user-avatar-placeholder {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: #ccc;
+}
+
+
+
+.content {
+    margin-left: 0; 
+    width: calc(100% - 240px);
+    padding: 24px;
+}
+
+.banner {
+    width: 100%;
+    height: 280px;
+    border-radius: 12px;
+    background-color: #2b3a42;
+    
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.banner-text {
+    max-width: 550px;
+}
+
+.banner-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.banner h1 {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.banner-btn {
+    padding: 10px 24px;
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.banner-btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    column-gap: 16px;
+    row-gap: 30px;
+}
+
+.video-card {
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.video-details {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+.thumbnail-placeholder {
+    width: 100%;          
+    aspect-ratio: 16 / 9; 
+    object-fit: cover;       
+    border-radius: 12px;    
+    margin-bottom: 12px;
+    display: block;         
+} 
+
+.channel-avatar-placeholder {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #ccc;
+    flex-shrink: 0;
+}
+.video-text h4 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #0f0f0f;
+    margin-bottom: 6px; 
+   
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.channel-name {
+    font-size: 13px;
+    color: #606060;
+}
+
+.video-stats {
+    font-size: 13px;
+    color: #606060;
+    margin-top: 2px;
+}
